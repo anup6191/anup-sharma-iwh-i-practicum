@@ -1,0 +1,27 @@
+//- ** This is a sample of a pug template and how it uses the data passed to it from index.js.
+
+doctype html
+html 
+    head 
+        title= `${title}`
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet", href="/css/style.css")
+    body    
+        h1 Custom Object Table (Books)
+        a.link(href="/update-cobj") Add to this table
+        table
+            thead
+                tr
+                    th Book Name
+                    th Author
+                    th Genre
+            tbody
+                each book in data
+                    tr
+                        td #{book.properties.book_name}
+                        td #{book.properties.author}
+                        td #{book.properties.genre}
+                //- .card 
+                //-     h2.card__name #{book.properties.book_name}
+                //-     p.card__author Author:- #{book.properties.author}
+                //-     p.card__genre Genre:- #{book.properties.genre}

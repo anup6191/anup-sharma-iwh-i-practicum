@@ -1,0 +1,21 @@
+doctype html
+html 
+    head 
+        title= `${title}`
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet", href="/css/style.css")
+    body    
+        h1 Add New Book
+        a.link(href="/") Return to the homepage
+    
+        form.form-wrapper(action="/update-cobj" method="POST")
+            label(for="book_name") Book Name:
+            input(type="text" name="book_name" id="book_name" required)
+            br
+            label(for="author") Author:
+            input(type="text" name="author" id="author" required)
+            br
+            label(for="genre") Genre:
+            input(type="text" name="genre" id="genre" required)
+            br
+            button.submit-button(type="submit") Add Book
